@@ -1,0 +1,7 @@
+{
+  "name": "LinguistAI Document Translator",
+  "description": "A professional translation tool powered by Gemini that supports direct text input and PDF/document uploads for seamless translation and proofreading.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
